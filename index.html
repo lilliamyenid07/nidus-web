@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIDUS | Protege el Nido del Océano</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#2c2c2c;
+}
+
+header{
+position:absolute;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+z-index:10;
+}
+
+header nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:100vh;
+background:background:url("imagenes/hero.png")
+display:flex;
+align-items:center;
+padding:0 80px;
+color:white;
+}
+
+.hero-text h1{
+font-size:60px;
+font-weight:300;
+}
+
+.hero-text h1 span{
+color:#5ed3c4;
+}
+
+.hero-text p{
+margin-top:20px;
+font-size:20px;
+}
+
+.hero-text button{
+margin-top:30px;
+padding:15px 35px;
+background:#5ed3c4;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+}
+
+section{
+padding:80px 60px;
+text-align:center;
+}
+
+section h2{
+font-size:40px;
+margin-bottom:60px;
+font-weight:300;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+gap:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:20px;
+font-weight:400;
+font-size:22px;
+}
+
+.price{
+margin:15px 0;
+font-size:20px;
+font-weight:bold;
+}
+
+.card button{
+padding:12px 30px;
+background:#5ed3c4;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+.banner{
+height:500px;
+background:url("imagenes/banner.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+padding-left:80px;
+color:white;
+}
+
+.banner h2{
+font-size:50px;
+font-weight:300;
+}
+
+.banner h2 span{
+color:#5ed3c4;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#0f3f3b;
+color:white;
+}
+
+@media(max-width:768px){
+
+.hero{
+padding:0 30px;
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+.banner{
+padding-left:30px;
+text-align:left;
+}
+
+.banner h2{
+font-size:35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>NIDUS</h2>
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Nosotros</a>
+<a href="#">Tienda</a>
+<a href="#">Blog</a>
+<a href="#">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Protege el Nido <br><span>del Océano</span></h1>
+<p>Camisetas Ecológicas, Inspiradas en el Mar</p>
+<button>Comprar Ahora</button>
+</div>
+</section>
+
+<section>
+<h2>Camisetas Ecológicas para Conservar el Océano</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="imagenes/producto1.png" alt="Camiseta Nido Marino">
+<h3>Camiseta Nido Marino</h3>
+<p class="price">$28.00</p>
+<button>Comprar Ahora</button>
+</div>
+
+<div class="card">
+<img src="imagenes/producto2.png" alt="Camiseta Travesía Tortuga">
+<h3>Camiseta Travesía Tortuga</h3>
+<p class="price">$28.00</p>
+<button>Comprar Ahora</button>
+</div>
+
+<div class="card">
+<img src="imagenes/producto3.png" alt="Camiseta Amenaza Plástica">
+<h3>Camiseta Amenaza Plástica</h3>
+<p class="price">$30.00</p>
+<button>Comprar Ahora</button>
+</div>
+
+</div>
+</section>
+
+<section class="banner">
+<h2>Salva el Nido.<br><span>Salva el Océano.</span></h2>
+</section>
+
+<footer>
+<p>© 2026 NIDUS | Marca de conciencia ambiental</p>
+</footer>
+
+</body>
+</html>
